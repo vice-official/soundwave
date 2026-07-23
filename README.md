@@ -14,7 +14,7 @@ A modern music streaming platform powered by the Spotify API, featuring server-s
 
 ### Built With
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,redux,postgres,prisma,supabase,npm,git,vscode" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,redux,postgres,prisma,supabase,npm,git,vscode" />
 
 <img src="https://img.shields.io/badge/Auth.js-black?style=for-the-badge&logo=auth0&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spotify_API-1DB954?style=for-the-badge&logo=spotify&logoColor=white"/>
